@@ -1,0 +1,848 @@
+[
+ {
+  "name": "Era FM",
+  "streamUrl": "https://stream.rcs.revma.com/gs7xxfmbv4uvv",
+  "website": "https://era.je/",
+  "logo": "https://d62zl39gesnj2.cloudfront.net/stations/era/2025/era_square_updated.png",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 1,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/gs7xxfmbv4uvv": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Hot FM",
+  "streamUrl": "https://stream.rcs.revma.com/drakdf8mtd3vv/hls.m3u8",
+  "website": "https://www.hotfm.audio/",
+  "logo": "https://assets-mpa.hotfm.audio/media/Logo/profile_photo_1000x1000-01_v2.jpg",
+  "bitrate": 24,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 2,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/drakdf8mtd3vv/hls.m3u8": 24
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sinar FM",
+  "streamUrl": "https://n08a-eu.rcs.revma.com/azatk0tbv4uvv/8_1ksmof3jo7vso02/playlist.m3u8",
+  "website": "https://audio1.syok.my/sinar",
+  "logo": "https://radio-online.my/storage/radios/8384/45312/conversions/aKWaLIfLRFuSBriZVWgA3q2vOUg8II-metac2luYXIxMTEucG5n--lg.webp",
+  "bitrate": 64,
+  "codec": "UNKNOWN",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 3,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://n08a-eu.rcs.revma.com/azatk0tbv4uvv/8_1ksmof3jo7vso02/playlist.m3u8": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Hitz FM",
+  "streamUrl": "https://stream.rcs.revma.com/488kt4sbv4uvv",
+  "website": "https://hitz.syok.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "english",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 4,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/488kt4sbv4uvv": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Fly FM",
+  "streamUrl": "https://stream.rcs.revma.com/q17aka9mtd3vv",
+  "website": "https://www.flyfm.audio/",
+  "logo": "https://assets-mpa.flyfm.audio/media/Logo/profile_photo_1000x1000-04.jpg",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "english",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 5,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/q17aka9mtd3vv": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Mix FM",
+  "streamUrl": "https://stream.rcs.revma.com/v5pq3htbv4uvv/hls.m3u8",
+  "website": "https://mix.syok.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "english",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 6,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/v5pq3htbv4uvv/hls.m3u8": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Lite FM",
+  "streamUrl": "https://stream.rcs.revma.com/bn4ex8sbv4uvv",
+  "website": "https://lite.syok.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "english",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 7,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/bn4ex8sbv4uvv": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "My FM",
+  "streamUrl": "https://stream.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8",
+  "website": "https://my.com.my/",
+  "logo": "null",
+  "bitrate": 22,
+  "codec": "AAC",
+  "language": "chinese",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 8,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8": 22
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Suria FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3",
+  "website": "https://suria.my/",
+  "logo": "https://media.suria.my/wp-content/uploads/2023/07/31100922/suria-logo.png",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 9,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "THR Gegar",
+  "streamUrl": "http://167.114.131.90:5316/stream/1/",
+  "website": "https://gegarmuzikfm.blogspot.com/2018/04/gegarmuzikfm.html?m=1",
+  "logo": "https://3.bp.blogspot.com/-lnJT1kMFO34/XMbKVtofavI/AAAAAAAAAHY/CarM8YkIw2E9o7QNXD2QF5YG27KfDkxFQCLcBGAs/s1600/received_1034045073452429.png",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 10,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://167.114.131.90:5316/stream/1/": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Raaga",
+  "streamUrl": "https://n06.rcs.revma.com/1ut6qwtbv4uvv",
+  "website": "https://raaga.syok.my/",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "tamil",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 11,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://n06.rcs.revma.com/1ut6qwtbv4uvv": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Melody FM",
+  "streamUrl": "https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8",
+  "website": "https://melody.my/",
+  "logo": "null",
+  "bitrate": 22,
+  "codec": "AAC",
+  "language": "chinese",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 12,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8": 22
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Goxuan",
+  "streamUrl": "https://n07a-eu.rcs.revma.com/xt9nhzsbv4uvv/7_1kpxic2j08fx102/playlist.m3u8?rj-ttl=5&rj-tok=AAABkBoH3fsAEu93wxYlLEnxBQ",
+  "website": "https://goxuan.syok.my/",
+  "logo": "https://media2.fishtank.my/app_themes/goxuan/assets/images/landscape_goxuan.png",
+  "bitrate": 64,
+  "codec": "UNKNOWN",
+  "language": "chinese",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 13,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://n07a-eu.rcs.revma.com/xt9nhzsbv4uvv/7_1kpxic2j08fx102/playlist.m3u8?rj-ttl=5&rj-tok=AAABkBoH3fsAEu93wxYlLEnxBQ": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "988 FM",
+  "streamUrl": "https://28103.live.streamtheworld.com/988_FMAAC.aac",
+  "website": "https://www.988.com.my/on-air/",
+  "logo": "https://www.988.com.my/wp-content/themes/988_web/assets/988-logo.png",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "chinese",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 14,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://28103.live.streamtheworld.com/988_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kool 101",
+  "streamUrl": "https://stream.rcs.revma.com/3930238mtd3vv/hls.m3u8",
+  "website": "https://www.koolfm.audio/",
+  "logo": "null",
+  "bitrate": 24,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 15,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/3930238mtd3vv/hls.m3u8": 24
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Eight FM",
+  "streamUrl": "https://stream.rcs.revma.com/qp0xrd9mtd3vv",
+  "website": "https://www.eightfm.com.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "chinese",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 16,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/qp0xrd9mtd3vv": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Zayan FM",
+  "streamUrl": "https://n04.rcs.revma.com/7ww2a4tbv4uvv/4_vpzncxu6ffle02/playlist.m3u8",
+  "website": "https://zayan.syok.my/",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "UNKNOWN",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 17,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://n04.rcs.revma.com/7ww2a4tbv4uvv/4_vpzncxu6ffle02/playlist.m3u8": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "IKIM FM",
+  "streamUrl": "https://stream.rcs.revma.com/kz3pdu9wz2nwv/hls.m3u8",
+  "website": "https://ikimhub.my/",
+  "logo": "https://ikimhub.my/frontend/favicon.png",
+  "bitrate": 22,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 18,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/kz3pdu9wz2nwv/hls.m3u8": 22
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Red FM",
+  "streamUrl": "https://22253.live.streamtheworld.com/RED_FMAAC.aac",
+  "website": "https://so.zuiai.tv/link/?s=https://www.rtm.gov.my/",
+  "logo": "https://zuiai.tv/zb_users/upload/2026/2/2026021770053457_mini.jpg",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "english",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 19,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://22253.live.streamtheworld.com/RED_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "BFM 89.9",
+  "streamUrl": "https://22253.live.streamtheworld.com/BFM_SC",
+  "website": "https://bfm.my/",
+  "logo": "null",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 20,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://22253.live.streamtheworld.com/BFM_SC": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Cats FM",
+  "streamUrl": "https://stream.rcs.revma.com/51qe53rv0y3vv.m4a",
+  "website": "https://www.catsfm.my/",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 21,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/51qe53rv0y3vv.m4a": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Manis FM",
+  "streamUrl": "https://stream.rcs.revma.com/nzgauqq1v7zuv",
+  "website": "https://rcs.revma.com/",
+  "logo": "https://ui-avatars.com/api/?name=Manis+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 22,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/nzgauqq1v7zuv": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "City Plus FM",
+  "streamUrl": "https://stream.rcs.revma.com/9ykdmcawe1bwv",
+  "website": "https://www.cityplusfm.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "chinese",
+  "country": "Malaysia",
+  "category": "malaysia",
+  "order": 23,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rcs.revma.com/9ykdmcawe1bwv": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Nasional FM",
+  "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3",
+  "website": "https://nasionalfm.rtm.gov.my/",
+  "logo": "null",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 24,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Klasik FM",
+  "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3",
+  "website": "https://radioklasik.rtm.gov.my/",
+  "logo": "null",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 25,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "TraXX FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FMAAC_SC",
+  "website": "https://radio.rtm.gov.my/station/traxxfm",
+  "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/TraXX_FM.png/250px-TraXX_FM.png",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "english",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 26,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FMAAC_SC": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Ai FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FMAAC_SC",
+  "website": "https://rtmklik.rtm.gov.my/radio/nasional/72171#!",
+  "logo": "https://rtmklik.rtm.gov.my/favicon.ico",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "chinese",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 27,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FMAAC_SC": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Minnal FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC_SC",
+  "website": "https://minnalfm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "tamil",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 28,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC_SC": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Asyik FM",
+  "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FM.mp3",
+  "website": "https://rtm.gov.my/",
+  "logo": "https://upload.wikimedia.org/wikipedia/en/b/b3/Asyik_FM_Logo.PNG",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 29,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FM.mp3": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "KL FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KL_FMAAC_SC",
+  "website": "https://klfm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 30,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/KL_FMAAC_SC": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Johor FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOHOR_FMAAC.aac",
+  "website": "https://johorfm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 31,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/JOHOR_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kedah FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KEDAH_FMAAC.aac",
+  "website": "https://kedahfm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 32,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/KEDAH_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kelantan FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC.aac",
+  "website": "https://kelantanfm.rtm.gov.my/",
+  "logo": "https://static.mytuner.mobi/media/tvos_radios/XZGnRuLMS4.jpg",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 33,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Keningau FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KENINGAU_FM.mp3",
+  "website": "https://keningaufm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 34,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/KENINGAU_FM.mp3": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Labuan FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LABUAN_FMAAC.aac",
+  "website": "https://labuanfm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 35,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/LABUAN_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Langkawi FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LANGKAWI_FM.mp3",
+  "website": "https://langkawifm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 36,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/LANGKAWI_FM.mp3": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Melaka FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MELAKA_FMAAC.aac",
+  "website": "https://melakafm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 37,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/MELAKA_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Mutiara FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MUTIARA_FMAAC.aac",
+  "website": "https://mutiarafm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 38,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/MUTIARA_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Negeri FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/NEGERI_FMAAC.aac",
+  "website": "https://negerifm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 39,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/NEGERI_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Pahang FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/PAHANG_FMAAC.aac",
+  "website": "https://pahangfm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 40,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/PAHANG_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Perak FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/PERAK_FMAAC.aac",
+  "website": "https://perakfm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 41,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/PERAK_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Perlis FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/PERLIS_FMAAC.aac",
+  "website": "https://perlisfm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 42,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/PERLIS_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sabah FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aac",
+  "website": "https://sabahfm.rtm.gov.my/",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 43,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sabah V FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac",
+  "website": "https://sabahvfm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "english",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 44,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sarawak FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SARAWAK_FMAAC.aac",
+  "website": "https://sarawakfm.rtm.gov.my",
+  "logo": "null",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 45,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SARAWAK_FMAAC.aac": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Terengganu FM",
+  "streamUrl": "https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC",
+  "website": "https://terengganufm.rtm.gov.my/",
+  "logo": "https://play-lh.googleusercontent.com/8Nd8meMq2CHdCKYvTf1-P-noukb-7oMFtEAdpwu7mNvrVJHVqDsweS80pwJ2gjxvlA=w240-h480-rw",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 46,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Wai FM",
+  "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3",
+  "website": "https://rtm.gov.my/",
+  "logo": "https://play-lh.googleusercontent.com/uxM8yNfSSSXXmrI2Jft9Md3V-SrlyBl8XYk1YrnEXykn71l3AK8g8_kjQsFk1lLi-hM=w600-h300-pc0xffffff-pd",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "malay",
+  "country": "Malaysia",
+  "category": "rtm",
+  "order": 47,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3": 96
+  },
+  "mirrorBitrates": []
+ }
+]
